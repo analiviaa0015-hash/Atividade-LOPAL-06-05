@@ -1,16 +1,15 @@
+let quantidade = -1
+let soma = 0
+let media
+let numero
 
-let opcao;
+while (numero != 0) {
+    numero = Number(prompt("Digite o número (0 para sair)"));
+    soma = soma + numero;
+    quantidade = quantidade + 1;
+    media = soma/quantidade;
+    
+} alert (`A soma é ${soma}, a média é ${media}, e você inseriu ${quantidade} números`);
 
-do {
-    opcao = Number(prompt("Insira sua área de interresse: 1-Inserir produto 2-Listar produtos 3- Sair"));
 
-    if (opcao === 1){
-        prompt("Você escolheu inserir os produtos...")
-    } if (opcao === 2){
-        prompt ("Você escolheu listar os produtos... ")
-    }
-
-} while (opcao != 3);
-
-alert("Sessão encerada!");
 
